@@ -23,67 +23,65 @@ export default {
       titulo: 'Cuestionario',
       introduccion:
         '<b>Objetivo:</b> evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
-      barajarPreguntas: false,
+      barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál es la finalidad del control de inventarios en una unidad productiva agroforestal?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'Registrar solo las ventas finales de cada cosecha.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'Controlar las existencias y movimientos de insumos.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Programar únicamente las tareas de cada cuadrilla.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Sustituir los conteos físicos por estimaciones.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
         },
         {
           id: 2,
-          texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
+          texto: '¿Qué caracteriza al sistema de inventario permanente?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Efectuar conteos físicos al cierre de cada semestre.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Estimar existencias según las compras previstas.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'Registrar de forma continua las entradas y salidas.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Contar únicamente los productos ya cosechados.',
               esCorrecta: false,
             },
           ],
@@ -92,28 +90,28 @@ export default {
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
+          texto: '¿Qué indica el punto de reorden de un insumo?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Nivel de existencias que activa una nueva compra.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Cantidad máxima que admite el área de bodega.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Volumen cosechado en el último ciclo productivo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Precio límite establecido para adquirir insumos.',
               esCorrecta: false,
             },
           ],
@@ -123,28 +121,28 @@ export default {
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Cuál de las siguientes asociaciones corresponde a un sistema silvopastoril?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Árboles, pasturas y ganado en un mismo terreno.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Árboles y cultivos agrícolas sin criar ganado.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Árboles maderables sin pasturas ni animales.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Cultivos agrícolas y ganado sin árboles asociados.',
               esCorrecta: false,
             },
           ],
@@ -153,28 +151,29 @@ export default {
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué documento debe consultarse cuando existe duda sobre la compatibilidad de dos agroquímicos?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'El registro diario de asistencia de trabajadores.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'La factura de adquisición de cada agroquímico.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'La ficha de datos de seguridad de cada producto.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'El cronograma de cosecha del sistema productivo.',
               esCorrecta: false,
             },
           ],
@@ -183,29 +182,32 @@ export default {
         },
         {
           id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
+          texto: '¿Qué permite definir una matriz RACI?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'La asignación de dosis de insumos por área cultivada y lote.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'Las funciones de responsable, aprobador, consultado e informado.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'Los costos de depreciación de la maquinaria y las herramientas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Los tiempos de germinación y cosecha de cada especie sembrada.',
               esCorrecta: false,
             },
           ],
@@ -215,28 +217,28 @@ export default {
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
+            '¿Para qué se utiliza un profesiograma en las labores agroforestales?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Definir los requisitos físicos y técnicos de cada cargo.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Establecer los precios de venta de cada cultivo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Calcular los márgenes financieros de la cosecha.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Determinar la rotación de insumos en el almacén.',
               esCorrecta: false,
             },
           ],
@@ -246,28 +248,28 @@ export default {
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
+            '¿Cuál de estas acciones forma parte del mantenimiento preoperacional de una motosierra?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Calcular los costos y la rentabilidad de la operación.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Estimar las cosechas de la siguiente temporada.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'Comprobar la tensión de cadena y el freno de seguridad.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Actualizar los precios de comercialización del lote.',
               esCorrecta: false,
             },
           ],
@@ -277,28 +279,28 @@ export default {
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué propósito cumple la estratificación temporal en un sistema agroforestal?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'Unificar la fecha de cosecha de todas las especies.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'Combinar ciclos distintos para escalonar la producción.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Restringir la siembra a cultivos de ciclo corto.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Posponer el mantenimiento hasta la cosecha final.',
               esCorrecta: false,
             },
           ],
@@ -307,29 +309,28 @@ export default {
         },
         {
           id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+          texto: '¿Qué expresa el rendimiento por jornal?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'La cosecha o superficie trabajada por jornal utilizado.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'El porcentaje del precio que recibe el intermediario.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La cantidad de agua almacenada por área cultivada.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'El valor de los costos fijos por unidad de producción.',
               esCorrecta: false,
             },
           ],
@@ -338,29 +339,32 @@ export default {
         },
         {
           id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
+          texto: 'Si un sistema asociado tiene un LER de 1,25, ¿qué indica?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Menor eficiencia del sistema asociado frente al monocultivo.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto:
+                'Igual uso de la superficie en los dos sistemas productivos.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Un 25 % más de tierra en monocultivos para igualar la producción.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Una pérdida del 25 % de la cosecha en el sistema asociado.',
               esCorrecta: false,
             },
           ],
@@ -370,28 +374,28 @@ export default {
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué evalúa la relación beneficio/costo de un proyecto agroforestal?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto: 'La cantidad de personas contratadas por cada cuadrilla.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'La relación entre los beneficios y costos del proyecto.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto: 'La distancia de siembra utilizada entre los árboles.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La periodicidad de mantenimiento de herramientas.',
               esCorrecta: false,
             },
           ],
@@ -400,29 +404,28 @@ export default {
         },
         {
           id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+          texto: '¿Cuál es un ejemplo de costo fijo de la unidad productiva?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'El consumo de semillas para cada lote establecido.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'La compra de fertilizantes para cada ciclo agrícola.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'El pago del impuesto predial de la unidad productiva.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'La cantidad de envases utilizados durante la cosecha.',
               esCorrecta: false,
             },
           ],
@@ -432,28 +435,28 @@ export default {
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿En qué se diferencia el costeo basado en actividades (ABC) del costeo tradicional?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
+              texto: 'Asigna costos indirectos según actividades realizadas.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Distribuye costos solo según volumen de producción.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Estima los costos indirectos según el precio de venta.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Clasifica costos según el total de cosecha obtenida.',
               esCorrecta: false,
             },
           ],
@@ -462,29 +465,180 @@ export default {
         },
         {
           id: 15,
-          texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
+          texto: '¿Qué representa el margen de contribución unitario?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La suma del precio unitario y el costo fijo total.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La diferencia entre precio unitario y costo variable.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'El valor total de la madera obtenida en el año.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'El costo acumulado de las existencias finales.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 16,
+          texto: '¿Cuándo se alcanza el punto de equilibrio?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Cuando las existencias llegan al nivel mínimo previsto.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Cuando los cultivos completan su ciclo de cosecha.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Cuando los ingresos totales igualan los costos totales.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Cuando el precio de venta supera la tasa de descuento.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 17,
+          texto: '¿Qué permite la sistematización de información financiera?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Prescindir de los comprobantes y facturas de compra.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Reemplazar los registros de supervisión de campo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Omitir la clasificación de los costos de producción.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'Organizar registros y elaborar informes financieros.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Cuál es una medida preventiva frente al déficit hídrico en una unidad agroforestal?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Instalar coberturas vegetales y riego por goteo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Interrumpir el seguimiento de las lluvias y sequías.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Suspender las labores de mantenimiento del cultivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reducir la diversidad de productos del sistema.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 19,
+          texto: '¿Cuál es el orden de las etapas del ciclo PHVA?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Hacer, verificar, actuar y después planificar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Planificar, hacer, verificar y finalmente actuar.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Verificar, planificar, actuar y después hacer.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Actuar, verificar, hacer y después planificar.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Cuál es la finalidad de una lista de chequeo operativa agroforestal?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Sustituir las normas técnicas de calidad vigentes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Definir los precios finales de toda la producción.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Comprobar los criterios establecidos para una labor.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Calcular el rendimiento de todos los factores.',
               esCorrecta: false,
             },
           ],
